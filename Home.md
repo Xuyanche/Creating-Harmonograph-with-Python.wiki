@@ -7,8 +7,8 @@ This is a project to create harmonograph with python3. We can  caculate the coor
 Wiki of harmonograph: https://en.wikipedia.org/wiki/Harmonograph  
 The discription of harmonograph on wikipedia is as follow:  
 > A harmonograph is a mechanical apparatus that employs pendulums to create a geometric image. A typical harmonograph has two pendulums that move in such a fashion, and a pen that is moved by two perpendicular rods connected to these pendulums. Therefore, the path of the harmonograph figure is described by the parametric equations:  
-x(t)=A~1~ * sin(tf~1~ + p~1~) * e<sup>-d~1~t</sup> + A~2~ * sin(tf~2~ + p~2~) * e<sup>-d~2~t</sup>    
-y(t)=A~3~ * sin(tf~3~ + p~1~) * e<sup>-d~3~t</sup> + A~4~ * sin(tf~4~ + p~4~) * e<sup>-d~4~t</sup>   
+x(t)=A<sub>1</sub> * sin(tf<sub>1</sub> + p<sub>1</sub>) * e<sup>-d<sub>1</sub>t</sup> + A<sub>2</sub> * sin(tf<sub>2</sub> + p<sub>2</sub>) * e<sup>-d~2~t</sup>    
+y(t)=A<sub>3</sub> * sin(tf<sub>3</sub> + p<sub>3</sub>) * e<sup>-d<sub>3</sub>t</sup> + A<sub>4</sub> * sin(tf<sub>4</sub> + p~4~) * e<sup>-d<sub>4</sub>t</sup>    
 
 ## Pygame & Serial
 Pygame and serial library are used in this project. Pygame can help us construct the picture of harmonographs very easily. And serial can help us command the hardware through USB port.  
